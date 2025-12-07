@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  /* transition: 0.1s; */
+}
+
+::selection {
+  background: white;
+  color: black;
+  text-shadow: none;
+}
+
+body {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+button {
+  border: none;
+  border-radius: 5px;
+  font-size: 2.5rem;
+}
+button:hover {
+  cursor: pointer;
+}
+
+nav {
+  width: 90%;
+  display: flex;
+  align-items: center;
+}
+
+h1 {
+  font-size: 4rem;
+  padding: 10px 0;
+  margin: auto;
+}
+
+#darkMode {
+  float: right;
+  background-color: black;
+  height: 50px;
+  width: 50px;
+}
+
+.calculator-container {
+  background-color: #262626;
+  max-height: 80vh;
+  max-width: 60vh;
+  border-radius: 18px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.result-container {
+  background-color: #d9d9d9;
+  height: 70px;
+  padding: 8px;
+  font-size: 1.5rem;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+#operationMemory,
+#result {
+  color: black;
+}
+
+.buttons-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.square-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 90px);
+  grid-template-rows: repeat(4, 90px);
+  grid-gap: 15px;
+}
+
+.square-btn {
+  font-size: 2rem;
+  margin: 3px;
+}
+
+.clear-btn {
+  background-color: #595959;
+  color: white;
+  font-size: 2rem;
+  padding: 15px;
+  margin: 15px 7px;
+  width: 150px;
+}
+
+.number-btn {
+  background-color: #3c3c3c;
+  color: white;
+}
+.number-btn:hover {
+  background-color: #313131;
+}
+
+.operator-btn {
+  background-color: #ffae00;
+  color: black;
+}
+.operator-btn:hover {
+  background-color: #ffae00d0;
+}
+
+footer {
+  position: fixed;
+  cursor: default;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+}
+
+.github-logo {
+  transition: 0.1s ease-in-out;
+  height: 30px;
+  margin-left: 20px;
+}

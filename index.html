@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <h1>Calculator</h1>
+      <button id="darkMode">🌙</button>
+    </nav>
+    <section class="calculator-container">
+      <div class="result-container">
+        <p id="operationMemory"></p>
+        <h2 id="result"></h2>
+      </div>
+      <div class="buttons-container">
+        <div class="clear-buttons">
+          <button class="clear-btn" id="clearBtn">CLEAR</button>
+          <button class="clear-btn" id="deleteBtn">DELETE</button>
+        </div>
+        <div class="square-buttons">
+          <button class="number-btn">7</button>
+          <button class="number-btn">8</button>
+          <button class="number-btn">9</button>
+          <button class="operator-btn" data-value="/">/</button>
+
+          <button class="number-btn">4</button>
+          <button class="number-btn">5</button>
+          <button class="number-btn">6</button>
+          <button class="operator-btn" data-value="*">x</button>
+
+          <button class="number-btn">1</button>
+          <button class="number-btn">2</button>
+          <button class="number-btn">3</button>
+          <button class="operator-btn" data-value="-">-</button>
+
+          <button class="number-btn">0</button>
+          <button class="number-btn">.</button>
+          <button class="number-btn">=</button>
+          <button class="operator-btn" data-va="+">+</button>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <p>NBX 2025 ©</p>
+      <a href="https://github.com/SuperThinou" target="_blank"
+        ><img src="github-mark.svg" alt="Github logo" class="github-logo"
+      /></a>
+    </footer>
+  </body>
+</html>
