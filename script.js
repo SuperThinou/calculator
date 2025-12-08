@@ -78,6 +78,7 @@ equalBtn.addEventListener("click", () => {
   const resultValue = operate(num1, num2, operator);
   operationMemory.textContent = num1 + " " + operator + num2;
   result.textContent = resultValue;
+
   num1 = resultValue;
   num2 = null;
   operator = "";
@@ -94,8 +95,30 @@ function operate(num1, num2, operator) {
     case "*":
       return num1 * num2;
     case "/":
-      return num2 === 0 ? "Impossible (division par zéro)" : num1 / num2;
+      alert("Impossible: Dvision by 0");
+      return num2 === 0 ? null : num1 / num2;
     default:
       return "Erreur opérateur";
   }
 }
+
+// Keyboard settings
+document.addEventListener("keydown", (e) => {
+  const key = e.key;
+
+  if ((key >= "0" && key <= "9") || key === ".") {
+    const btn = document.querySelector(`.number-btn[data-value="${key}"]`);
+      ;
+  }
+
+  if (["+", "-", "*", "/"].includes(key)) {
+    const btn = document.querySelector(`.operator-btn[data-value="${key}"]`);
+    if (btn) btn.click();
+  }
+
+  if (key === "Enter" || key === "=") equalBtn.click();
+
+  if (key === "Backspace" || key === "Delete") deleteBtn.click();
+
+  if (key.toLowerCase() === "c" || key === "Escape") clearBtn.click();
+});
