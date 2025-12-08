@@ -93,6 +93,7 @@ document.addEventListener("keydown", (e) => {
 
   if ((key >= "0" && key <= "9") || key === ".") {
     const btn = document.querySelector(`.number-btn[data-value="${key}"]`);
+    if (btn) btn.click();
   }
 
   if (["+", "-", "*", "/"].includes(key)) {
