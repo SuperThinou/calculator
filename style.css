@@ -101,12 +101,18 @@ h1 {
   width: 150px;
 }
 
-.number-btn {
+.number-btn,
+#equalBtn {
   background-color: #3c3c3c;
   color: white;
 }
-.number-btn:hover {
+.number-btn:hover,
+#equalBtn:hover {
   background-color: #313131;
+}
+.number-btn:active,
+#equalBtn:active {
+  background-color: #2b2b2b;
 }
 
 .operator-btn {
@@ -115,6 +121,9 @@ h1 {
 }
 .operator-btn:hover {
   background-color: #ffae00d0;
+}
+.operator-btn:active {
+  background-color: #ffae009b;
 }
 
 footer {
@@ -134,4 +143,7 @@ footer {
   transition: 0.1s ease-in-out;
   height: 30px;
   margin-left: 20px;
+}
+.github-logo:hover {
+  transform: scale(1.2);
 }
