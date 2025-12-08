@@ -1,3 +1,6 @@
+const darkModeBtn = document.querySelector("#darkModeBtn");
+const root = document.documentElement;
+
 const result = document.querySelector("#result");
 const operationMemory = document.querySelector("#operationMemory");
 const numberButtons = document.querySelectorAll(".number-btn");
@@ -84,6 +87,26 @@ equalBtn.addEventListener("click", () => {
   operator = "";
 });
 
+// Keyboard settings
+document.addEventListener("keydown", (e) => {
+  const key = e.key;
+
+  if ((key >= "0" && key <= "9") || key === ".") {
+    const btn = document.querySelector(`.number-btn[data-value="${key}"]`);
+  }
+
+  if (["+", "-", "*", "/"].includes(key)) {
+    const btn = document.querySelector(`.operator-btn[data-value="${key}"]`);
+    if (btn) btn.click();
+  }
+
+  if (key === "Enter" || key === "=") equalBtn.click();
+
+  if (key === "Backspace" || key === "Delete") deleteBtn.click();
+
+  if (key.toLowerCase() === "c" || key === "Escape") clearBtn.click();
+});
+
 function operate(num1, num2, operator) {
   num1 = parseFloat(num1);
   num2 = parseFloat(num2);
@@ -102,23 +125,13 @@ function operate(num1, num2, operator) {
   }
 }
 
-// Keyboard settings
-document.addEventListener("keydown", (e) => {
-  const key = e.key;
+// Theme switcher
+darkModeBtn.addEventListener("click", () => {
+  const currentTheme = root.getAttribute("data-theme");
 
-  if ((key >= "0" && key <= "9") || key === ".") {
-    const btn = document.querySelector(`.number-btn[data-value="${key}"]`);
-      ;
+  if (currentTheme === "dark") {
+    root.setAttribute("data-theme", "light");
+  } else {
+    root.setAttribute("data-theme", "dark");
   }
-
-  if (["+", "-", "*", "/"].includes(key)) {
-    const btn = document.querySelector(`.operator-btn[data-value="${key}"]`);
-    if (btn) btn.click();
-  }
-
-  if (key === "Enter" || key === "=") equalBtn.click();
-
-  if (key === "Backspace" || key === "Delete") deleteBtn.click();
-
-  if (key.toLowerCase() === "c" || key === "Escape") clearBtn.click();
 });

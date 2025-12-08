@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,7 +10,10 @@
   <body>
     <nav>
       <h1>Calculator</h1>
-      <button id="darkMode">🌙</button>
+      <button id="darkModeBtn" class="theme-toggle">
+        <div class="moon">🌙</div>
+        <div class="sun">☀️</div>
+      </button>
     </nav>
     <section class="calculator-container">
       <div class="result-container">
@@ -48,7 +51,7 @@
     <footer>
       <p>NBX 2025 ©</p>
       <a href="https://github.com/SuperThinou" target="_blank"
-        ><img src="github-mark-white.svg" alt="Github logo" class="github-logo"
+        ><img src="github-mark-yellow.svg" alt="Github logo" class="github-logo"
       /></a>
     </footer>
   </body>
