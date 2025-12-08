@@ -118,7 +118,11 @@ function operate(num1, num2, operator) {
     case "*":
       return num1 * num2;
     case "/":
-      alert("Impossible: Dvision by 0");
+      if (num1 === 0 || num2 === 0) {
+        alert("Impossible: Dvision by 0");
+        (operator = ""), (num1 = null), (num2 = null);
+        return num1, num2, operator;
+      }
       return num2 === 0 ? null : num1 / num2;
     default:
       return "Erreur opérateur";
